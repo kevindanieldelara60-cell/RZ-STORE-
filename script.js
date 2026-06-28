@@ -38,19 +38,19 @@ groups:[
 {
 subtitle:"CANTIDADES BAJAS",
 items:[
-["100 seguidores","$290","Seguidores","100"],
-["500 seguidores","$860","Seguidores","500"],
+["100 seguidores","$700","Seguidores","100"],
+["500 seguidores","$1300","Seguidores","500"],
 ["700 seguidores","$1265","Seguidores","700"]
 ]
 },
 {
 subtitle:"LISTA DE SEGUIDORES CON PROMO",
 items:[
-["1.000 seguidores","$1725","Seguidores","1000"],
-["2.000 seguidores","$2990","Seguidores","2000"],
-["3.000 seguidores","$4370","Seguidores","3000"],
-["4.000 seguidores","$5750","Seguidores","4000"],
-["5.000 seguidores ⭐","$7475","Seguidores","5000"]
+["1.000 seguidores","$1950","Seguidores","1000"],
+["2.000 seguidores","$2500","Seguidores","2000"],
+["3.000 seguidores","$3300","Seguidores","3000"],
+["4.000 seguidores","$4200","Seguidores","4000"],
+["5.000 seguidores ⭐","$5400","Seguidores","5000"]
 ]
 },
 {
